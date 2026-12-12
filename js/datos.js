@@ -130,7 +130,7 @@ const EVENTOS_EJEMPLO = [
 //   emoji, titulo, actual, meta, unidad, nota (opcional)
 const OBJETIVOS = [
   { emoji:"💰", titulo:"Banco de la hermandad", actual:0, meta:100, unidad:"oros",
-    nota:"Para comprar el banco de la hermandad. Si quieres aportar, dale el oro a cualquier Guardián del Atelier ✿" },
+    nota:"Si te sobra alguna moneda, puedes depositarla directamente en el banco de la hermandad. Solo si te apetece, sin ninguna obligación ✿" },
 ];
 
 const NOTICIAS = [
