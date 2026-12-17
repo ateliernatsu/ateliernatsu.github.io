@@ -195,11 +195,34 @@
   },
   {
     "nombres": [
+      "akher0021"
+    ],
+    "rango": "aprendiz",
+    "forever": true
+  },
+  {
+    "nombres": [
       "Rita",
       "Kvano",
       "kvan0"
     ],
     "rango": "aprendiz",
+    "forever": false
+  },
+  {
+    "nombres": [
+      "Sana",
+      "vadejous"
+    ],
+    "rango": "aprendiz",
+    "forever": true
+  },
+  {
+    "nombres": [
+      "Akheronta",
+      "akheronta_47135"
+    ],
+    "rango": "visitante",
     "forever": false
   }
 ]
